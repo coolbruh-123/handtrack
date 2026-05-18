@@ -9,7 +9,7 @@ Compatible with mediapipe >= 0.10
 
 **Auto-downloads hand_landmarker.task (~8 MB) on first run.**
 
-# ── Controls ──────────────────────────────────────────────────────────────────
+# Controls
   Palm (hand centre)              → moves the cursor
   Push hand FORWARD (z-depth)    → left click  (no LIDAR — uses relative z)
   Fist                           → right click
@@ -18,7 +18,7 @@ Compatible with mediapipe >= 0.10
 
   Q / ESC  — quit
   F        — toggle FPS
-# ──────────────────────────────────────────────────────────────────────────────
+# Credits!!
 made by umair (@coolbruh-123 on GitHub)
 credit to mediapipe team for the amazing Tasks API and hand_landmarker model
 credit to pyautogui for the simple cross-platform control API
